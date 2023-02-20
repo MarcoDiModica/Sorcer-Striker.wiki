@@ -1,2 +1,2 @@
 Welcome to the Sorcer-Striker wiki!
-MMMMMMMMMMMMMMMMMMMAAAAAAAAAAAAAAAAAA MEEEEEEEEEEEEENNNNNNNNN
+(https://www.markdownguide.org/cheat-sheet/)
