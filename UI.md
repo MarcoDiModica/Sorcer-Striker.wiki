@@ -1,17 +1,17 @@
 # Workflow of Menus
 Sorcer Striker's menu system is organized in a way that makes it easy for players to navigate. The menus are:
 
-Main Menu: The main menu appears when the game is launched. It provides the following options:
+## 1. Main Menu: The main menu appears when the game is launched. It provides the following options:
 Start Game: This option starts the game and takes the player to the first level.
 High Scores: This option shows the list of top scores achieved by players.
 Options: This option lets the player configure the game's settings such as sound, music, and controls.
 Quit Game: This option quits the game and takes the player back to the desktop.
-Pause Menu: The pause menu appears when the player pauses the game by pressing the "Esc" key. It provides the following options:
+## 2. Pause Menu: The pause menu appears when the player pauses the game by pressing the "Esc" key. It provides the following options:
 Resume Game: This option resumes the game from where the player left off.
 Restart Level: This option restarts the current level.
 Options: This option lets the player configure the game's settings.
 Quit Game: This option quits the game and takes the player back to the desktop.
-Game Over Menu: The game over menu appears when the player loses all their lives. It provides the following options:
+## 3. Game Over Menu: The game over menu appears when the player loses all their lives. It provides the following options:
 Restart Level: This option restarts the current level.
 Quit Game: This option quits the game and takes the player back to the desktop.
 # HUD Analysis
