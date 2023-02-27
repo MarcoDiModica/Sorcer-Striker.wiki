@@ -39,7 +39,7 @@ Heavy Dragon: a half dragon-half ship machine with three fire-breathing heads.
 ### Items/Power-Ups:
 Small gold bags, bomb attack recharges. 
 
-Magic tomes dropped by winged faeries which provide powerups: 
+Magic tomes dropped by winged faeries which provide powerups, and that are upgraded up to three levels upon collecting the same type: 
 1. Wind (green): the ship obtains powerful and penetrating frontal attacks.
 2. Fire (red): the ship obtains projectiles that follow the enemies.
 3. Ice (blue): the ship obtains projectiles that cover the sides of the ship.
