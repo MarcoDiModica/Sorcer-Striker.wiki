@@ -18,8 +18,12 @@ Overall, _Sorcer Striker_ is science fantasy-themed, so magical creatures and sp
 
 # 2. **Level Analysis**
 
--Stage 1 (Loop 1): 
+## -Stage 1 (Loop 1): 
 
-Description: the first level sets the player in the initial shuttle, where the protagonists take flight. After soaring above a forest and a body of water, we will approach a coastal town surrounded by ramparts. Nevertheless, the settlement has been taken by enemy forces. Once the village is cleared, the protagonist will enter the forest yet again.
+### Description: the first level sets the player in the initial shuttle, where the protagonists take flight. After soaring above a forest and a body of water, we will approach a coastal town surrounded by ramparts. Nevertheless, the settlement has been taken by enemy forces. Once the village is cleared, the protagonist will enter the forest yet again. 
+
+### Difficulty: as expected from the first level, once the player has a hold onto the controls, it is quite easy.
+
+### 
 
 
