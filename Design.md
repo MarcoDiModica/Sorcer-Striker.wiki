@@ -4,7 +4,7 @@ _Sorcer Striker_ quickly presents the player with the plot of the game. A violen
 
 -Cain: an eager fighter who believes the strongest prevail -and with no doubt about it- he thinks he is the strongest.
 
--Chitta: an inquisitive magician, who prioritizes her own objectives before the greater good, in search for wealth and fame.
+-Chitta: an inquisitive sorceress, who prioritizes her own objectives before the greater good, in search for wealth and fame.
 
 -Miyamoto: a prideful dragon-like samurai being who fights along humanity in order to avenge his master.
 
@@ -20,10 +20,26 @@ Overall, _Sorcer Striker_ is science fantasy-themed, so magical creatures and sp
 
 ## -Stage 1 (Loop 1): 
 
-### Description:    the first level sets the player in the initial shuttle, where the protagonists take flight. After soaring above a forest and a body of water, we will approach a coastal town surrounded by ramparts. Nevertheless, the settlement has been taken by enemy forces. Once the village is cleared, the protagonist will enter the forest yet again. 
+### Description:
+The first level sets the player in the initial shuttle, where the protagonists take flight. After soaring above a forest and a body of water, we will approach a coastal town surrounded by ramparts. Nevertheless, the settlement has been taken by enemy forces. Once the village is cleared, the protagonist will enter the forest yet again. 
 
-### Difficulty:    as expected from the first level, once the player has a hold onto the controls, it is quite easy.
+### Difficulty:    
+As expected from the first level, once the player has a hold onto the controls, it is quite easy.
 
-### 
+### Enemies:
+The list of enemies of this level is the following: small red drone, red cloak magician, blue dragon, bomber airship, small field tank, small red goblin gliders, walking goblin, small walking armor, small tortoise, flying red goblins, golden armor guards, heavy double-cannon tanks, 
 
+### Bosses:
+Akeron: giant tortoise mounted with a fortress.
 
+Bashinet: the prince of the Gobligan Empire, rides a red, double speared Sorcer Striker.
+
+Heavy Dragon: a half dragon-half ship machine with three fire-breathing heads.
+
+### Items/Power-Ups:
+Small gold bags, bomb attack recharges. 
+
+Magic tomes dropped by winged faeries which provide powerups: 
+1. Wind (green): the ship obtains powerful and penetrating frontal attacks.
+2. Fire (red): the ship obtains projectiles that follow the enemies.
+3. Ice (blue): the ship obtains projectiles that cover the sides of the ship.
