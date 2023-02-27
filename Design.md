@@ -1,4 +1,4 @@
-**Narrative structure**
+# 1. **Narrative structure**
 
 _Sorcer Striker_ quickly presents the player with the plot of the game. A violent uprising has ocurred, led by the Gobligan Empire, which sent monsters and abominations to end with humanity. A desperate King Codwenna -the ultimate objective of the Gobligan Empire- who discovered that the evil empire was being ruled, surprisingly, by a human, placed a bounty for this vicious leader, awaiting the arrival of a hero. Through the usage of ancient, unknown magical weapons of great power, four individuals rose to the challenge.
 
@@ -15,5 +15,11 @@ Overall, _Sorcer Striker_ is science fantasy-themed, so magical creatures and sp
 
 
 ***
+
+# 2. **Level Analysis**
+
+-Stage 1 (Loop 1): 
+
+Description: the first level sets the player in the initial shuttle, where the protagonists take flight. After soaring above a forest and a body of water, we will approach a coastal town surrounded by ramparts. Nevertheless, the settlement has been taken by enemy forces. Once the village is cleared, the protagonist will enter the forest yet again.
 
 
