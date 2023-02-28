@@ -27,7 +27,7 @@ The first level sets the player in the initial shuttle, where the protagonists t
 As expected from the first level, once the player has a hold onto the controls, it is quite easy.
 
 ### Enemies:
-The list of enemies of this level is the following: small red drone, red cloak magician, blue dragon, bomber airship, small field tank, small red goblin gliders, walking goblin, small walking armor, small tortoise, flying red goblins, golden armor guards, heavy double-cannon tanks, 
+The list of enemies of this level is the following: small red drone, red cloak magician, blue dragon, bomber airship, small field tank, small red goblin gliders, walking goblin, small walking armor, small tortoise, flying red goblin, golden armor guard, heavy double-cannon tank, small mounted turret.
 
 ### Bosses:
 Akeron: giant tortoise mounted with a fortress.
@@ -43,3 +43,24 @@ Magic tomes dropped by winged faeries which provide powerups, and that are upgra
 1. Wind (green): the ship obtains powerful and penetrating frontal attacks.
 2. Fire (red): the ship obtains projectiles that follow the enemies.
 3. Ice (blue): the ship obtains projectiles that cover the sides of the ship.
+
+## -Stage 2 (Loop 1):
+
+### Description:
+The second stage starts with the protagonist flying over a sea of dark clouds. After a brief moment, the character will approach a gigantic airship, manned by goblins and armed to the teeth. With a steady pace, the ship is cleared and the boss governing this particular level will appear.
+
+### Difficulty:
+In this level, projectiles result higher in number, resulting in a slight increment of the difficulty; specially given that one of the boss' attacks has a homing effect and will follow our Sorcer Striker for a short period of time. Overall, the difficulty remains easy.
+
+### Enemies: 
+The list of enemies of this level is the following: small red drone, flying blue tank, motorized goblin glider, red jaw airship, blue spinning blade, yellow mounted turret, hovering tower, double great golden mounted cannon, crawling orange tank, crawling orange tank youngling, small mounted turret, small field tank.
+
+### Bosses: 
+Mosaic Fortress: a heavy armored, tank-producing factory with several small turrets attached to it that, when destroyed, refresh after a few seconds.
+
+Skull Howard the Third: a large red ship with a skull on its head, protected by metal claws and spiky shoulder pads. His attacks consist of green lazer beams, claw grappling lounges and homing blue orbs.
+
+### Items/Power-Ups: 
+Small gold bags, bomb attack recharges and small golden chests containing coins. The power-ups are the seen in Stage 1.
+
+
