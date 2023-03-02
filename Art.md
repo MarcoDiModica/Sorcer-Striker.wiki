@@ -1,16 +1,16 @@
-El arte del juego es de fantasía científica, hecha todo con pixel art.
+The art of the game is science fantasy, done all with pixel art.
 
-- En la etapa 1 tiene un estilo futurista con ciudades flotantes, dragones mecánicos y diferentes tipos de robots. En el resto de etapas sigue siendo la misma temática, solamente que va cambiando de escenario. 
+- In the 1st stage it has a futuristic style with floating cities, mechanical dragons and different types of robots. In the rest of the stages it continues to be the same theme, only that the setting changes.
 ---
-- En la etapa 2 sucede en las nubes hasta que llega a una especie de nave que va por el cielo. 
+- In the 2nd stage it happens in the clouds until it reaches a kind of ship that goes through the sky.
 ---
-- En la 3a etapa entramos como a una especie de castillo demoníaco. 
+- In the 3rd stage we enter as a kind of demonic castle.
 ---
-- En la 4a etapa pasamos por un desierto hasta llegar a una ciudad futurista y toda destrozada, pero llega un momento que la ciudad se desmorona y en realidad estábamos en una ciudad futurista del espacio. 
+- In the 4th stage we went through a desert until we reached a futuristic city and all destroyed, but there comes a time when the city falls apart and we were actually in a futuristic space city.
 ---
-- En la 5 etapa estamos como en una ciudad infernal de camino a un castillo. 
+- In the 5th stage we are like in a hellish city on the way to a castle.
 ---
-- En la 6 etapa estamos en una especie de arena de combate de la que tenemos que escapar. 
+- In the 6th stage we are in a kind of combat arena from which we have to escape.
 ---
-- A partir del 7 etapa se acaba el juego y simplemente entras en bucle hasta que mueras.
+- From the 7th stage the game ends and you simply enter a loop until you die.
 
