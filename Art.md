@@ -1,4 +1,4 @@
-#Mood Analysis & Level Art
+# Mood Analysis & Level Art
 
 The art of the game is science fantasy, done all with pixel art.
 
@@ -32,5 +32,5 @@ The art of the game is science fantasy, done all with pixel art.
 
 ---
 
-#SPRITES
+# SPRITES
 
