@@ -37,8 +37,6 @@ The art of the game is science fantasy, done all with pixel art.
 ![final](https://user-images.githubusercontent.com/125266260/222518014-c4b6480c-0cda-4233-96ca-0465d3df27ea.PNG)
 
 ---
----
----
 
 # SPRITES
 
