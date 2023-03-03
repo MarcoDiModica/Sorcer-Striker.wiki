@@ -1,20 +1,30 @@
-# Workflow of Menus
+# Workflow of Menus:
 
 
-## Main Menu: The main menu appears when the game is launched. It provides the following options:
+The game opens up with a short introduction cinematic which includes the logo of the creator
+## Main Menu: 
 
+![](https://github.com/MarcoDiModica/Sorcer-Striker/blob/main/Wiki%20materials/UI%20Images/Opening.png)
+The main menu appears when the game is launched. It provides the following options:
+![](https://github.com/MarcoDiModica/Sorcer-Striker/blob/main/Wiki%20materials/UI%20Images/Main%20menu.png)
 ### Start Game: 
 This option starts the game and takes the player to the first level.
 ### High Scores: 
 This option shows the list of top scores achieved by players.
 ### Config: 
 This option allows players to adjust the game settings such as difficulty level, number of lives, and button configuration.
-## Pause Menu: The pause menu appears when the player pauses the game by pressing the "Start" button. It provides the following options:
-### Continue: This option resumes the game from where the player left off.
-### End Game: This option ends the game and takes the player back to the main menu.
-## Game Over Menu: The game over menu appears when the player loses all their lives. It provides the following options:
-### Retry: This option allows the player to try again from the beginning of the level.
-### End Game: This option ends the game and takes the player back to the main menu.
+## Pause Menu: 
+The pause menu appears when the player pauses the game by pressing the "Start" button. It provides the following options:
+### Continue: 
+This option resumes the game from where the player left off.
+### End Game: 
+This option ends the game and takes the player back to the main menu.
+## Game Over 
+Menu: The game over menu appears when the player loses all their lives. It provides the following options:
+### Retry: 
+This option allows the player to try again from the beginning of the level.
+### End Game: 
+This option ends the game and takes the player back to the main menu.
 
 # HUD Analysis
 The HUD in the original arcade version of Sorcer Striker displays essential information that helps the player navigate the game. The HUD is organized in the following order:
