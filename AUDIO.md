@@ -37,7 +37,7 @@
 
 07 riot dance 
 
-![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
+![Sorcer Striker](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0vlrPxN3kKBixgqV1vRkuTOkBDT0yIKq_mw&usqp=CAU)
 
 
 
