@@ -16,7 +16,7 @@ Jordi Tur:  [github](https://github.com/Jordopol)
 
 Marco di Modica:  [github](https://github.com/MarcoDiModica)
 
-Alex Becerra:
+Alex Becerra:  [github](https://github.com/Bonnie041008)
 
 Yiwei Ye:  [github](https://github.com/Yeeway69)
 
