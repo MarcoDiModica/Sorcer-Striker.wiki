@@ -71,3 +71,7 @@ Boss health is displayed at the top of the screen when the player engages a boss
 The level timer is displayed at the top of the screen. It shows the time the player has left to complete the level.
 
 In conclusion, Sorcer Striker's UI is designed to provide players with the information they need to navigate the game. The menu system is simple and easy to navigate, while the HUD displays important information in a logical order that corresponds with the player's progress through the game.
+
+
+tu texto encima de esto y luego borras esta frase, el home ese es para volver a la pagina de inicio tnx
+ [HOME](Home)
