@@ -31,7 +31,7 @@
 
 06 round clear 
 
-![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
+![Sorcer Striker](https://images.igdb.com/igdb/image/upload/t_1080p/vqltffcet7b3jhhgkbfk.png)
 
 
 
