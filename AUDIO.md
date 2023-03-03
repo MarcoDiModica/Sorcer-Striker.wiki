@@ -10,20 +10,9 @@
  ![Sorcer Striker](https://vgmrips.net/files/Arcade/Sorcer_Striker_%28Toaplan_2%29.png)
 
 
-
-
-
-
-
-
-
-
-
-
-
 03 inspire
 
- ![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
+ ![Sorcer Striker](https://i.ytimg.com/vi/r-BdDAty_0k/sddefault.jpg)
 
 
 
