@@ -31,19 +31,29 @@ Menu: The game over menu appears when the player loses all their lives. It asks 
 ### Retry: 
 This option allows the player to try again from the beginning of the level.
 ### End Game: 
-After 10 seconds of the countdown, if the player does not register the continued input, then the game ends and takes the player back to the intro and the main menu.
+After 10 seconds of the countdown, if the player does not register the continued input, the game ends and takes the player back to the intro and the main menu.
 ![](https://github.com/MarcoDiModica/Sorcer-Striker/blob/main/Wiki%20materials/UI%20Images/Game%20over.png)
 
-Importantly, a scoreboard screen also shows up after gameover.
+Importantly, a scoreboard screen also shows up after the game over.
 
 ## Ending
+
 ![](https://github.com/MarcoDiModica/Sorcer-Striker/blob/main/Wiki%20materials/UI%20Images/ending.png)
 
 After the game is finished, a "THANKS FOR PLAYING" page is included.
 
 
 # HUD Analysis
-The HUD in the original arcade version of Sorcer Striker displays essential information that helps the player navigate the game. The HUD is organized in the following order:
+
+![](https://github.com/MarcoDiModica/Sorcer-Striker/blob/main/Wiki%20materials/UI%20Images/HUB%20analysis%20marks.png)
+
+The HUB during gameplay provides crucial important information to the player:
+
+## Player:
+Indicates the current number of player and participants, as well as paying(insert coin) status.
+
+## Stage:
+When entering a new Stage, it declears the current Stage number.
 
 ## Score: 
 The score is displayed in the top left corner of the screen. It shows the player's current score.
@@ -51,8 +61,5 @@ The score is displayed in the top left corner of the screen. It shows the player
 ## Lives: 
 The number of lives is displayed in the top right corner of the screen. It shows how many lives the player has left.
 
-
-## Level Timer: 
-The level timer is displayed at the top of the screen. It shows the amount of time the player has left to complete the level.
-
-In conclusion, the original arcade version of Sorcer Striker has a simple menu system and HUD that provide players with the information they need to navigate the game. The HUD is organized in a logical order that corresponds with the player's progress through the game.
+# Conclusion
+In conclusion, the original arcade version of Sorcer Striker has an uncomplicated menu system and HUD that provide players with the information they need to navigate the game. The HUD is organized logically, corresponding with the player's progress through the game.
