@@ -12,7 +12,7 @@ Sorcer striker its a vertical scrolling shooter game, players assume the role fr
 
 the bounty placed by King Codwenna of Violent Kingdom over Gobligan's head.
 
-Jordi Tur:
+Jordi Tur:  [github](https://github.com/Jordopol)
 
 Marco di Modica:  [github](https://github.com/MarcoDiModica)
 
