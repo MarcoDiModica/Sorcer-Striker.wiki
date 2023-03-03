@@ -2,6 +2,7 @@
 Sorcer Striker's menu system is organized to make it easy for players to navigate. The menus are:
 
 ## 1. Main Menu:
+![](https://github.com/MarcoDiModica/Sorcer-Striker/blob/main/Wiki%20materials/UI%20Images/Main%20menu.png)
 The main menu appears when the game is launched. It provides the following options:
 
 ### Start Game:
