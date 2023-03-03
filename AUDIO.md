@@ -15,29 +15,9 @@
  ![Sorcer Striker](https://i.ytimg.com/vi/r-BdDAty_0k/sddefault.jpg)
 
 
-
-
-
-
-
-
-
-
-
-
-
 04 sorcer striker 
 
 ![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
-
-
-
-
-
-
-
-
-
 
 
 
@@ -49,28 +29,9 @@
 
  
 
-
-
-
-
-
-
-
-
-
 06 round clear 
 
 ![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -80,30 +41,9 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
 08 spiral locus 
 
 ![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -114,41 +54,15 @@
 
 
 
-
-
-
-
-
-
-
-
-
 10 rock the accept 
 
 ![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
 
 
 
-
-
-
-
-
-
-
-
-
 11 memorial fragment 
 
 ![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
-
-
-
-
-
-
-
-
 
 
 
@@ -160,27 +74,9 @@
 
 
 
-
-
-
-
-
-
-
-
 13 organic metal 
 
 ![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -192,14 +88,6 @@
 
 
 
-
-
-
-
-
-
-
-
 15 augmentative greed
 
 ![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
@@ -207,28 +95,9 @@
 
 
 
-
-
-
-
-
-
-
-
 16. ever lasting emotion.
 
 ![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
-
-
-
-
-
-
-
-
-
-
-
 
 
 
