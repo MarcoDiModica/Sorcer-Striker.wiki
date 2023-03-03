@@ -7,7 +7,7 @@
 
 02 credit
 
- ![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
+ ![Sorcer Striker](https://vgmrips.net/files/Arcade/Sorcer_Striker_%28Toaplan_2%29.png)
 
 
 
