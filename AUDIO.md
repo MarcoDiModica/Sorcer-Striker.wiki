@@ -214,3 +214,7 @@
 
 
 17 game over 
+
+
+
+ [HOME](Home)
