@@ -31,7 +31,7 @@
 
 06 round clear 
 
-![Sorcer Striker](https://images.igdb.com/igdb/image/upload/t_1080p/vqltffcet7b3jhhgkbfk.png)
+![Sorcer Striker](https://media.playright.dk/screen/015/933/25269-sorcer-striker@800x600min.png)
 
 
 
