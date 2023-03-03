@@ -34,14 +34,13 @@ Pablo Longarón:  [github](https://github.com/PabloL2003)      In charge of welc
 
 # Index.
 
-Link to [Analysis](Analysis)
+ [Analysis](Analysis)
 
 [Art](Art)
 
  [Audio](Audio)
 
 [Design](Design)
-
 
 
  [UI](UI)
