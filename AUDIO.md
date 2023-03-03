@@ -1,21 +1,21 @@
 ## Sound track
-01 destiny and ambition      [musica](https://drive.google.com/file/d/1INVyAYCPmJmSVxMR4uZpXisNxvUk2UUp/view?usp=share_link)
+01 destiny and ambition      [music](https://drive.google.com/file/d/1INVyAYCPmJmSVxMR4uZpXisNxvUk2UUp/view?usp=share_link)
 
 ![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
 
 
 
-02 credit
+02 credit    [music](https://drive.google.com/file/d/17rTLJDiTPpmEyXGLcpE8K3x1dN1Mr-BV/view?usp=share_link)
 
  ![Sorcer Striker](https://vgmrips.net/files/Arcade/Sorcer_Striker_%28Toaplan_2%29.png)
 
 
-03 inspire
+03 inspire    [music](https://drive.google.com/file/d/1ZN90ehwKCq0b6TQLPwce9SZYPAks5R6s/view?usp=share_link)
 
  ![Sorcer Striker](https://i.ytimg.com/vi/r-BdDAty_0k/sddefault.jpg)
 
 
-04 sorcer striker 
+04 sorcer striker   [music](https://drive.google.com/file/d/1HLsuNKpP24XTC6q64WOoDOlESHVR8szQ/view?usp=share_link)
 
 ![Sorcer Striker](https://www.emurom.net/images/emulation/mame/bosses/sstriker.webp)
 
