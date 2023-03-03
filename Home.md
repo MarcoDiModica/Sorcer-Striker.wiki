@@ -18,7 +18,7 @@ the bounty placed by King Codwenna of Violent Kingdom over Gobligan's head.
 
 [Design](Design)
 
- Link to [ Analysis]( Analysis)
+
 
  [UI](UI)
 
