@@ -16,15 +16,20 @@ the bounty placed by King Codwenna of Violent Kingdom over Gobligan's head.
 
 ## Team Members
 
-Jordi Tur:  [github](https://github.com/Jordopol)      In charge of Design
+### Jordi Tur:  
+  [github](https://github.com/Jordopol)      In charge of Design
 
-Marco di Modica:  [github](https://github.com/MarcoDiModica)        In charge of  Art 
+### Marco di Modica:  
+  [github](https://github.com/MarcoDiModica)        In charge of  Art 
 
-Alex Becerra:  [github](https://github.com/Bonnie041008)        In charge of  General Analysis 
+### Alex Becerra:  
+  [github](https://github.com/Bonnie041008)        In charge of  General Analysis 
 
-Yiwei Ye:  [github](https://github.com/Yeeway69)     In charge of UI
+### Yiwei Ye:   
+ [github](https://github.com/Yeeway69)     In charge of UI
 
-Pablo Longarón:  [github](https://github.com/PabloL2003)      In charge of welcoming page structure + Audio
+### Pablo Longarón:    
+[github](https://github.com/PabloL2003)      In charge of welcoming page structure + Audio
 
 
 
@@ -34,14 +39,14 @@ Pablo Longarón:  [github](https://github.com/PabloL2003)      In charge of welc
 
 # Index.
 
-1.  [Analysis](Analysis)
+### 1.  [Analysis](Analysis)
 
-2. [Art](Art)
+### 2. [Art](Art)
 
-3.  [Audio](Audio)
+### 3.  [Audio](Audio)
 
-4. [Design](Design)
+### 4. [Design](Design)
 
 
-5.  [UI](UI)
+### 5.  [UI](UI)
 
