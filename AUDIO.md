@@ -17,14 +17,14 @@
 
 04 sorcer striker 
 
-![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
+![Sorcer Striker](https://www.emurom.net/images/emulation/mame/bosses/sstriker.webp)
 
 
 
 
 05 exclaiming targets 1st boss 
 
-![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
+![Sorcer Striker](https://cdn.gamekult.com/images/gallery/32/325489/sorcer-striker-ps4-69f9dfda.jpg)
 
 
  
