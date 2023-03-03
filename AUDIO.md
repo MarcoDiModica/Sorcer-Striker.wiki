@@ -29,19 +29,19 @@
 
  
 
-06 round clear 
+06 round clear   [music](https://drive.google.com/file/d/1GEMrWb9YKpjgqEBsBlBBcf8NVA2yiZoz/view?usp=share_link)
 
 ![Sorcer Striker](https://media.playright.dk/screen/015/933/25269-sorcer-striker@800x600min.png)
 
 
 
-07 riot dance 
+07 riot dance [music](https://drive.google.com/file/d/1dVBe7LF36NwFamm6Xxw1I0vOaAj5olIj/view?usp=share_link)
 
 ![Sorcer Striker](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0vlrPxN3kKBixgqV1vRkuTOkBDT0yIKq_mw&usqp=CAU)
 
 
 
-08 spiral locus 
+08 spiral locus  [music](https://drive.google.com/file/d/1fCf6YPVSRvrSHrfwgsMFzjCNZT7Sp3Tr/view?usp=share_link)
 
 ![Sorcer Striker](https://i.ytimg.com/vi/lHNFkVJ0t6E/maxresdefault.jpg)
 
