@@ -6,7 +6,11 @@ Welcome to the Sorcer-Striker wiki!
 ![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
 
 
+Sorcer striker its a vertical scrolling shooter game, players assume the role from one of
 
+ the four bounty hunters to overthrow the Goblin empire led by King Gobligan and reclaim 
+
+the bounty placed by King Codwenna of Violent Kingdom over Gobligan's head.
 
 
 
