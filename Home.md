@@ -20,7 +20,7 @@ Alex Becerra:  [github](https://github.com/Bonnie041008)
 
 Yiwei Ye:  [github](https://github.com/Yeeway69)
 
-Pablo Longarón:https:  [github](https://github.com/PabloL2003)
+Pablo Longarón:  [github](https://github.com/PabloL2003)
 
 
 
