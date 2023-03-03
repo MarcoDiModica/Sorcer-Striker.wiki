@@ -22,7 +22,7 @@
 
 
 
-05 exclaiming targets 1st boss 
+05 exclaiming targets 1st boss     [music](https://drive.google.com/file/d/1zNKMTeYQtzh4I0tK9saZbOSYz9p4ZHf2/view?usp=share_link)
 
 ![Sorcer Striker](https://cdn.gamekult.com/images/gallery/32/325489/sorcer-striker-ps4-69f9dfda.jpg)
 
