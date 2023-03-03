@@ -2,11 +2,11 @@ Welcome to the Sorcer-Striker wiki!
 (https://www.markdownguide.org/cheat-sheet/)
 
 
-
+## Sorcer striker 
 ![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
 
 
-## Sorcer striker 
+
 
 Its a vertical scrolling shooter game, players assume the role from one of
 
@@ -34,14 +34,14 @@ Pablo Longarón:  [github](https://github.com/PabloL2003)      In charge of welc
 
 # Index.
 
- [Analysis](Analysis)
+1.  [Analysis](Analysis)
 
-[Art](Art)
+2. [Art](Art)
 
- [Audio](Audio)
+3.  [Audio](Audio)
 
-[Design](Design)
+4. [Design](Design)
 
 
- [UI](UI)
+5.  [UI](UI)
 
