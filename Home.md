@@ -6,25 +6,33 @@ Welcome to the Sorcer-Striker wiki!
 ![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
 
 
-Sorcer striker its a vertical scrolling shooter game, players assume the role from one of
+## Sorcer striker 
+
+Its a vertical scrolling shooter game, players assume the role from one of
 
  the four bounty hunters to overthrow the Goblin empire led by King Gobligan and reclaim 
 
 the bounty placed by King Codwenna of Violent Kingdom over Gobligan's head.
 
-Jordi Tur:  [github](https://github.com/Jordopol)
+## Team Members
 
-Marco di Modica:  [github](https://github.com/MarcoDiModica)
+Jordi Tur:  [github](https://github.com/Jordopol)      In charge of Design
 
-Alex Becerra:  [github](https://github.com/Bonnie041008)
+Marco di Modica:  [github](https://github.com/MarcoDiModica)        In charge of  Art 
 
-Yiwei Ye:  [github](https://github.com/Yeeway69)
+Alex Becerra:  [github](https://github.com/Bonnie041008)        In charge of  General Analysis 
 
-Pablo Longarón:  [github](https://github.com/PabloL2003)
+Yiwei Ye:  [github](https://github.com/Yeeway69)     In charge of UI
+
+Pablo Longarón:  [github](https://github.com/PabloL2003)      In charge of welcoming page structure + Audio
 
 
 
 
+
+
+
+# Index.
 
 [Art](Art)
 
