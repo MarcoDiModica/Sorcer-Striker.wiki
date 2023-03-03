@@ -64,3 +64,5 @@ Skull Howard the Third: a large red ship with a skull on its head, protected by 
 Small gold bags, bomb attack recharges and small golden chests containing coins. The power-ups are the seen in Stage 1.
 
 
+tu texto encima de esto y luego borras esta frase, el home ese es para volver a la pagina de inicio tnx
+ [HOME](Home)
