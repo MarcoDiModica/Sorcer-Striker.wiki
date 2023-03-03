@@ -61,5 +61,5 @@ The score is displayed in the top left corner of the screen. It shows the player
 ## Lives: 
 The number of lives is displayed in the top right corner of the screen. It shows how many lives the player has left.
 
-# Conclusion
+# Conclusion:
 In conclusion, the original arcade version of Sorcer Striker has an uncomplicated menu system and HUD that provide players with the information they need to navigate the game. The HUD is organized logically, corresponding with the player's progress through the game.
