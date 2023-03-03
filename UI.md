@@ -17,7 +17,7 @@ This option allows players to adjust the game settings such as difficulty level,
 ## Player selection:
 ![](https://github.com/MarcoDiModica/Sorcer-Striker/blob/main/Wiki%20materials/UI%20Images/Player%20selection%20menu.png)
 
-After hitting the start bottom, the game takes the player into a player selection page, where it allows up to 4 players to play, as well as giving player the freedom to choose their desired aircraft.
+After hitting the start bottom, the game takes the player to a player selection page, where it allows up to 4 players to play, as well as gives players the freedom to choose their desired aircraft.
 ## Pause Menu: 
 The pause menu appears when the player pauses the game by pressing the "Start" button. It provides the following options:
 ### Continue: 
@@ -32,9 +32,12 @@ Menu: The game over menu appears when the player loses all their lives. It asks 
 This option allows the player to try again from the beginning of the level.
 ### End Game: 
 After 10 seconds of the countdown, if the player does not register the continued input, the game ends and takes the player back to the intro and the main menu.
+
+### Scoreboard:
+
 ![](https://github.com/MarcoDiModica/Sorcer-Striker/blob/main/Wiki%20materials/UI%20Images/Game%20over.png)
 
-Importantly, a scoreboard screen also shows up after the game over.
+Importantly, a scoreboard screen also shows up after the game is over.
 
 ## Ending
 
@@ -50,10 +53,10 @@ After the game is finished, a "THANKS FOR PLAYING" page is included.
 The HUB during gameplay provides crucial important information to the player:
 
 ## Player:
-Indicates the current number of player and participants, as well as paying(insert coin) status.
+Indicates the current number of players and participants, as well as paying(insert coin) status.
 
 ## Stage:
-When entering a new Stage, it declears the current Stage number.
+When entering a new Stage, it informs the current Stage number.
 
 ## Score: 
 The score is displayed in the top left corner of the screen. It shows the player's current score.
