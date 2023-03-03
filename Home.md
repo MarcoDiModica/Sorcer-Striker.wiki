@@ -12,6 +12,8 @@ Sorcer striker its a vertical scrolling shooter game, players assume the role fr
 
 the bounty placed by King Codwenna of Violent Kingdom over Gobligan's head.
 
-
+Link to [feature map](Feature-map)
+Link to [feature map](Feature-map)
+Link to [feature map](Feature-map)
  [UI](UI)
 
