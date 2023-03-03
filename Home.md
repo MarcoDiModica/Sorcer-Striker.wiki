@@ -14,7 +14,7 @@ the bounty placed by King Codwenna of Violent Kingdom over Gobligan's head.
 
 Jordi Tur:
 
-Marco di Modica:[github](https://github.com/MarcoDiModica)
+Marco di Modica:  [github](https://github.com/MarcoDiModica)
 
 Alex Becerra:
 
