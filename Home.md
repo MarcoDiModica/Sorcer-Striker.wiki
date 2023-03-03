@@ -3,7 +3,7 @@ Welcome to the Sorcer-Striker wiki!
 
 
 
-
+![](![alt text](image.jpg))
 
 
 
