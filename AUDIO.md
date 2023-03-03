@@ -43,7 +43,7 @@
 
 08 spiral locus 
 
-![Sorcer Striker](https://upload.wikimedia.org/wikipedia/en/0/0d/Sorcer_Striker_arcade_flyer.gif)
+![Sorcer Striker](https://i.ytimg.com/vi/lHNFkVJ0t6E/maxresdefault.jpg)
 
 
 
