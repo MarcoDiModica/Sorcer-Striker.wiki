@@ -42,23 +42,23 @@ Sorcer Striker belongs to the [scrolling shooter](https://en.wikipedia.org/wiki/
 
 # Technical Profile
 
-CPU: [Motorola MC68000](https://en.wikipedia.org/wiki/Motorola_6800) and  [Zilog Z80](https://en.wikipedia.org/wiki/Zilog_Z80)
+**CPU**: Processor [Motorola MC68000](https://en.wikipedia.org/wiki/Motorola_6800) working at 12MHz and  the Coprocessor [Zilog Z80](https://en.wikipedia.org/wiki/Zilog_Z80) working at 4Mhz.
 
 ![image](https://user-images.githubusercontent.com/125266387/222922931-0f14404d-1c51-4346-bf13-c22703ba269f.png)
 
 
 
 
-GPU: GP9001 TOAPLAN
+**GPU**: GP9001 TOAPLAN
 
 ![image](https://user-images.githubusercontent.com/125266387/222922966-ac6a45f7-4776-46a7-b805-5d0dee576c08.png)
 
 
-Memory: 214 KB (Motorola + Zilog + [VRAM](https://en.wikipedia.org/wiki/Video_random_access_memory))
+**Memory**: 214 KB (Motorola + Zilog + [VRAM](https://en.wikipedia.org/wiki/Video_random_access_memory))
 
-Sound CPU/MCU: HD647180X0FS6 (Hitachi Z180 Compatible CPU with internal 16k ROM), Z84C0006PEC (Z80), NEC V25
+**Sound CPU/MCU**: HD647180X0FS6 (Hitachi Z180 Compatible CPU with internal 16k ROM), Z84C0006PEC (Z80), NEC V25
 
-Sound Chips:
+**Sound Chips**:
 
 YM3812 + YM3014B (DAC)
 
@@ -71,14 +71,14 @@ YM2151 + YM3012 (DAC) + M6295 + M6295
 YMZ280B-F + YAC516-E (DAC)
 
 
-Graphics Custom 208pin QFP: GP9001 L7A0498 TOA PLAN
+**Graphics Custom 208pin QFP**: GP9001 L7A0498 TOA PLAN
 
 
-Display: 320x240 pixels
+**Display**: 320x240 pixels
 
-Original resolution : 432x262 pixels
+**Original resolution** : 432x262 pixels
 
-Frames per second: 60 fps
+F**rames per second**: 60 fps
 
 
 
