@@ -1,5 +1,5 @@
 # Genre
-[Sorcer Striker](https://en.wikipedia.org/wiki/Sorcer_Striker) is a single-player/multiplayer vertical scrolling shooter develoved by [Razing](https://es.wikipedia.org/wiki/8ing/Raizing) (known nowadays as Eighting) designed for arcades and published by Able Corporation in Japan and Europe in 1993.
+[Sorcer Striker](https://en.wikipedia.org/wiki/Sorcer_Striker) is a single-player/multiplayer [vertical scrolling shooter](https://en.wikipedia.org/wiki/Vertically_scrolling_video_game#Vertically_scrolling_shooters) develoved by [Razing](https://es.wikipedia.org/wiki/8ing/Raizing) (known nowadays as Eighting) designed for arcades and published by Able Corporation in Japan and Europe in 1993.
 
 ![image](https://user-images.githubusercontent.com/125266387/222916536-ab94ad0c-399b-41fd-b500-ffbec4198010.png) 
 
@@ -14,11 +14,11 @@ _Gameplay of Sorcer Striker_
 _Sorcer Striker Art_
 
 
-Sorcer Striker belongs to the scrolling shooter genre, as the only thing the player has control is the ship as the screen scrolls vertically. Sorcer Striker shares many similarities with several games like Truxton (1988) or with others also released in 1993 like Raiden II and Daioh, both of them are also vertical scrolling shooters.
+Sorcer Striker belongs to the [scrolling shooter](https://en.wikipedia.org/wiki/Vertically_scrolling_video_game#Vertically_scrolling_shooters) genre, as the only thing the player has control is the ship as the screen scrolls vertically. Sorcer Striker shares many similarities with several games like [Truxton (1988)](https://en.wikipedia.org/wiki/Truxton_(video_game)) or with others also released in 1993 like [Raiden II](https://en.wikipedia.org/wiki/Raiden_II) and [Daioh](https://www.arcade-museum.com/game_detail.php?game_id=7485), both of them are also vertical scrolling shooters.
 
 # Similar Games
 
-* **Truxton** is a vertically scrolling shooter developed by Toaplan in 1988 and published in Japan and Europe by Taito and in North America by Midway. In this game you are settled in a future where an alien race called Gidans led by Doguvara, you put yourself in the shoes of a pilot to prevent the invasion of the planet Borogo. This title presents an artistic style similar to Sorcer Striker's in terms of the design of the enemies and the settings.
+* [**Truxton**](https://en.wikipedia.org/wiki/Truxton_(video_game)) is a vertically scrolling shooter developed by [Toaplan](https://en.wikipedia.org/wiki/Toaplan) in 1988 and published in Japan and Europe by Taito and in North America by Midway. In this game you are settled in a future where an alien race called Gidans led by Doguvara, you put yourself in the shoes of a pilot to prevent the invasion of the planet Borogo. This title presents an artistic style similar to Sorcer Striker's in terms of the design of the enemies and the settings.
 
 ![image](https://user-images.githubusercontent.com/125266387/222916709-3e79e7e1-81ce-4f59-88c3-f667b386a73e.png)
 
@@ -27,7 +27,7 @@ Sorcer Striker belongs to the scrolling shooter genre, as the only thing the pla
 ![image](https://user-images.githubusercontent.com/125266387/222916869-4192ed5c-e75d-4cb6-ab3b-7a3a2dabaa80.png)
 
 
-* **Raiden II** is also a vertically scrolling shooter developed by Seibu Kaihatsu for arcade machines in 1993. This game is a sequel of Raiden that continues the story of the defense of the Earth from the machines of the Crystals. In this game the player can switch between two types of weapon (heavy or normal) which can be upgraded with power-ups. The game also features multiplayer mode.
+* [**Raiden II**](https://es.wikipedia.org/wiki/Raiden_II) is also a vertically scrolling shooter developed by Seibu Kaihatsu for arcade machines in 1993. This game is a sequel of Raiden that continues the story of the defense of the Earth from the machines of the Crystals. In this game the player can switch between two types of weapon (heavy or normal) which can be upgraded with power-ups. The game also features multiplayer mode.
 
 ![image](https://user-images.githubusercontent.com/125266387/222916842-5659171e-7be3-48a3-b2a0-b708a0a45aec.png)
 
