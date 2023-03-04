@@ -41,6 +41,50 @@ Sorcer Striker belongs to the [scrolling shooter](https://en.wikipedia.org/wiki/
 
 
 # Technical Profile
+
+CPU: Motorola MC68000
+![image](https://user-images.githubusercontent.com/125266387/222922931-0f14404d-1c51-4346-bf13-c22703ba269f.png)
+
+GPU: GP9001 TOAPLAN
+![image](https://user-images.githubusercontent.com/125266387/222922966-ac6a45f7-4776-46a7-b805-5d0dee576c08.png)
+
+Sound CPU/MCU: HD647180X0FS6 (Hitachi Z180 Compatible CPU with internal 16k ROM), Z84C0006PEC (Z80), NEC V25
+Sound Chips:
+YM3812 + YM3014B (DAC)
+YM2151 + YM3014B
+YM2151 + YM3014B + M6295
+YM2151 + YM3012 (DAC) + M6295 + M6295
+YMZ280B-F + YAC516-E (DAC)
+
+Graphics Custom 208pin QFP: GP9001 L7A0498 TOA PLAN
+
+
+
+Memory:
+
+
+Storage: 
+
+
+Display: 432 262 320x240 pixels
+
+Original resolution : 432x262 pixels
+
+Frames per second: 60 fps
+
+Colors:
+
+Power: 
+
+Maximum sprites simultaneously in screen:
+
+Sprites Size:
+
+Dimensions:
+
+Hardware: 
+
+
 # History of the game
 ## Date of release
 Sorcer Striker was released for arcade machines as mentioned before by Able Corporation around Japan and Europe in May 1993. During 1994 the Japanese company [Shinseisha](https://en.wikipedia.org/wiki/Shinseisha) released an official adaptation of Sorcer Striker as a manga by Raizing and the same year they published an album with the game soundtrack exclusively in Japan.
@@ -50,7 +94,7 @@ Sorcer Striker was released for arcade machines as mentioned before by Able Corp
 
 ## Ports
 The game was first ported to the [X6800](https://en.wikipedia.org/wiki/X68000) by Electronic Arts on December 16 in 1994 which featured a [MIDI](https://en.wikipedia.org/wiki/MIDI) adapter. A few months later the game was ported this time to [FM Towns](https://en.wikipedia.org/wiki/FM_Towns) and published once again by Electronic Arts in February 1995, with the difference that this port had a lower frame rate and did not include as many special effects as in the X6800 port but improved the game's audio quality. Ten years later the game was once again ported to mobile phone platforms such as [EZweb](https://en.wikipedia.org/wiki/Au_(mobile_phone_company)) by the company Eighting, which is Raizing with an updated name. The last port that Sorcer Striker had was in November 2017 for the [PlayStation 4](https://en.wikipedia.org/wiki/PlayStation_4). This last port had improvements such as an easier difficulty and the option to play with two ships simultaneously with in single player mode.
-## Reception
+
 ## Achievements and reception
 
 [Sorcer Striker](https://en.wikipedia.org/wiki/Sorcer_Striker) was received with positive reviews in Europe and especially in Japan, where it became the seventh most popular game of the moment. Sorcer Striker also served as a cover letter for the [Razing](https://es.wikipedia.org/wiki/8ing/Raizing) company to enter the world of video games since it was its first project. Richard Löwenstein wrote an article for the popular German magazine [Amiga Joker](https://de.wikipedia.org/wiki/Amiga_Joker) where he compared Sorcer Striker with the previous named [Truxton](https://en.wikipedia.org/wiki/Truxton_(video_game)). The port to [X68000](https://en.wikipedia.org/wiki/X68000) was also well received and received a 9/10 star rating from PC magazine [Oh! X](https://ja.wikipedia.org/wiki/Oh!X) in Japan. In 2017 it was valued by [Famitsu](https://en.wikipedia.org/wiki/Famitsu) magazine with a 29/40 for its port to [PlayStation 4](https://en.wikipedia.org/wiki/PlayStation_4).
