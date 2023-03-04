@@ -51,7 +51,9 @@
 
 ### Basic enemy explosion .
 ![](https://i.987967.xyz/previews/sstrikera.png)
-### Big ahip explosion. 
+
+### Big ship explosion. 
+![](https://media.playright.dk/screen/015/933/25271-sorcer-striker@256x512min.png)
 
 ### Enemies recieving damage .
 ![](https://media.playright.dk/screen/015/933/25265-sorcer-striker@256x512min.png)
