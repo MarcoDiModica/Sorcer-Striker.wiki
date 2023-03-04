@@ -47,14 +47,14 @@
 
 ## Audio effects
 
-Grabbing a coin sound effect .
+### Grabbing a coin sound effect .
 
-Basic enemy explosion .
+### Basic enemy explosion .
 
-Big ahip explosion. 
+### Big ahip explosion. 
 
-Enemies recieving damage .
+### Enemies recieving damage .
 
-Grabbing a power up.
+### Grabbing a power up.
 
  [HOME](Home)
