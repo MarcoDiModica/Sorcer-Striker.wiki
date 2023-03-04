@@ -60,4 +60,6 @@
 ### Grabbing a power up.
 ![](https://media.playright.dk/screen/015/933/25271-sorcer-striker@256x512min.png)
 
+### Walking sound 
+![](https://t1.daumcdn.net/cfile/tistory/115DAD1A4C821F3F9F)
  [HOME](Home)
