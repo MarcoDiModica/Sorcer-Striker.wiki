@@ -50,7 +50,7 @@
 ### Grabbing a coin sound effect .
 
 ### Basic enemy explosion .
-
+![](https://i.987967.xyz/previews/sstrikera.png)
 ### Big ahip explosion. 
 
 ### Enemies recieving damage .
