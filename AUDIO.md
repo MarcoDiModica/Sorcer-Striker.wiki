@@ -48,7 +48,7 @@
 ## Audio effects
 
 ### Grabbing a coin sound effect .
-
+![](https://t1.daumcdn.net/cfile/tistory/115DAD1A4C821F3F9F)
 ### Basic enemy explosion .
 ![](https://i.987967.xyz/previews/sstrikera.png)
 
