@@ -42,7 +42,7 @@ Sorcer Striker belongs to the [scrolling shooter](https://en.wikipedia.org/wiki/
 
 # Technical Profile
 
-CPU: Motorola MC68000
+CPU: Motorola MC68000 and  Zilog Z80
 
 ![image](https://user-images.githubusercontent.com/125266387/222922931-0f14404d-1c51-4346-bf13-c22703ba269f.png)
 
@@ -54,7 +54,7 @@ GPU: GP9001 TOAPLAN
 ![image](https://user-images.githubusercontent.com/125266387/222922966-ac6a45f7-4776-46a7-b805-5d0dee576c08.png)
 
 
-
+Memory: 214 KB (Motorola + Zilog + VRAM)
 Sound CPU/MCU: HD647180X0FS6 (Hitachi Z180 Compatible CPU with internal 16k ROM), Z84C0006PEC (Z80), NEC V25
 
 Sound Chips:
@@ -67,21 +67,11 @@ YMZ280B-F + YAC516-E (DAC)
 Graphics Custom 208pin QFP: GP9001 L7A0498 TOA PLAN
 
 
-
-Memory:
-
-
-Storage: 
-
-
-Display: 432 262 320x240 pixels
+Display: 320x240 pixels
 
 Original resolution : 432x262 pixels
 
 Frames per second: 60 fps
-
-
-Maximum sprites simultaneously in screen:
 
 
 
