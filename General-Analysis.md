@@ -34,10 +34,14 @@ Sorcer Striker belongs to the scrolling shooter genre, as the only thing the pla
 
 
 ![image](https://user-images.githubusercontent.com/125266387/222916854-e88ffef2-3215-46f6-b402-ccc5b4462c08.png)
-# Technical Profile
+
 # Achievements and reception
 
 Sorcer Striker was received with positive reviews in Europe and especially in Japan, where it became the seventh most popular game of the moment. Sorcer Striker also served as a cover letter for the Razing company to enter the world of video games since it was its first project. Richard Löwenstein wrote an article for the popular German magazine Amiga Joker where he compared Sorcer Striker with the previous named Truxton. The game was ported to the X68000 and published by Electronic Arts on December 16, 1994, which was also well received and received a 9/10 star rating from PC Magazine Oh! X in Japan. In 2017 it was valued by Famitsu magazine with a 29/40 for its port to PlayStation 4.
+
+
+# Technical Profile
+
 
 tu texto encima de esto y luego borras esta frase, el home ese es para volver a la pagina de inicio tnx
  [HOME](Home)
