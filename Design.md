@@ -88,19 +88,48 @@ Special attacks are not the only element that can be upgraded, though. Our main 
 
 It is worth mentioning that these enhancements are kept between stages.
 
+
 4. ### Damage
 
-Life bars are not present in _Sorcer Striker_, while life counters are. That is due to the fact that a single enemy projectile or collision with solid stage objects will result in the destruction of the player's ship, making the game extremely challenging in the long run. Furhtermore, the player's Sorcer Striker will lose all enhancements that it previously had when dying, dropping all collected tomes, only giving the player the chance of retrieving up to one of them. The upgrades of the basic weapons will be lost, having to collect coins again. With this being established, death in _Sorcer Striker_ is extremely punishing when the player is ahead, and not so bad when the run has just begun. 
+Life bars are not present in _Sorcer Striker_, while life counters are. That is due to the fact that a single enemy projectile or collision with solid stage objects will result in the destruction of the player's ship, making the game exceptionally challenging in the long run. Furhtermore, the player's Sorcer Striker will lose all enhancements that it previously had when dying, and a life counter will be lost, dropping all collected tomes, only giving the player the chance of retrieving up to one of them. The upgrades of the basic weapons will be lost, having to collect coins again. With this being established, death in _Sorcer Striker_ is extremely punishing when the player is ahead, and not so bad when the run has just begun. 
 
 
 ## Events 
+Following the simplistic structure of the game and its progression, there are a few events that must be raised in order to encapsulate the gameplay in stages and create the feeling of a certain progression. These are the following: 
+
+### - Start of the campaign
+Upon beginning the run and after choosing character, the player will see a sequence in which the protagonist will take flight riding their Sorcer Striker, transitioning into the gameplay. The scene is exclusive to this moment of the gameplay, and will not be repeated. 
+
+### - Mini-Boss appears
+While advancing through the different stages of the game, the player will encounter enemies which are more powerful than average, but that do not fit within the category of proper bosses. These enemies conform the primary lesser challenges to the player alongside constant survival, and must be implemented successfully in order to attain climatic scenes. The following event normally accompanies these mini-boss fights, as well as boss battles.
+
+### - Changes of pace
+The base _Sorcer Striker_ follows a constant scrolling velocity, which would result in a dull gameplay. Nevertheless, there are specific moments in every stage of the campaign in which the pacing of the scrolling slows down; in fact, sometimes the scrolling completely stops. This events are performed in order to grant special moments of the gameplay, like boss battles, a deeper singnificance, and to allow the player to focus on the challenge ahead. Pacing morphs also occur within the stages themselves, confering the player the option to observe the scenery. Some of these changes in pace have a narrative meaning as well; for example, in Stage 2, while gliding over the giant Gobligan ship, the pace of the scrolling is heavily slowed in order to give the sensation to the player that their mission is to eradicate all goblins on the ship.
+
+### - Boss appears
+Alike mini-boss battles, these events are challenges presented to the player. The main differences between these two types of encounters are, firstly, that there is only one boss in each level, while several mini-bosses may appear in a single stage; the difficulty is higher when battling a proper boss, as everyone would expect; and finally, proper boss battles only take place in the end of the stage, this meaning that when the main boss is defeated, the correspondent stage will have been cleared by the player. Also, proper boss battles are communicated to the player by a message on the middle of the screen. Boss battles shape the climax of every single level in all aspects: difficulty, skill expression from the player and visual enticement.
+
+### - Stage clear
+Right after defeating the boss of a stage, a brief animation-like event will happen, in which the player will lose control of the Sorcer Striker and a blue window containing text will pop up. The text portrays a short phrase or monologue from protagonist, developing its personality and givin the player clues about the character's true objectives and aspirations. These flavor texts will change depending on the chosen character. Following this window, a message will appear on screen, reading: **STAGE CLEAR**.
+
+### - Death/Revival
+The protagonist's Sorcer Striker will explode upon contact with any projectile or enemy solid. After a brief moment, the ship will reappear and an invencibility period will be started, in which the player will lose all upgrades and will lose a life, but will be unaffected by projectiles and contact with enemies nor environment. While this invencibility time is ticking, shown to the player as a flicker of the ship's sprite, they will be allowed to phase through enemies as they were not there, to shoot and to interact with power-ups. 
+
+### - All lifes lost
+When the three starting lifes are lost by the player, the whole screen will be tinted grey, the game will momentarily pause, and a message asking if the player wishes to continue will appear, as well as a countdown. If the countdown reaches to its end, the run will finish and the player will be brought to the main menu; this would serve as a defeat. If the player decides to continue, however, a credit will be expended and they will be given the possibility to chose character once again, anyhow in a more simplistic way than the portrayed in the character selection screen (in the top left corner of the screen four small sprites appear to be chosen). When the player has chosen a character, life counters, number of bombs, score and upgrades will be reset, and the invencibility period will start. 
+
+### - Level begins
+This event is a short, momentarily animation-like action, that occurs in the launching point of every stage, in which the player's ship is positioned at the central vertical axis of the screen and a stylized message of the title of the stage is presented to the player before givin them control of the ship.
 
 
 ## Objects to be defined
+This subsection will consist on a brief list containing the basic features of every set of objects (player, enemies...) presented by _Sorcer Striker_.
+
+
 
 ***
 
-4. #Controls 
+# 4. **Controls** 
 
 tu texto encima de esto y luego borras esta frase, el home ese es para volver a la pagina de inicio tnx
  [HOME](Home)
