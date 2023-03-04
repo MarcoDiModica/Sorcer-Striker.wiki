@@ -1,5 +1,5 @@
 # Genre
- is a single-player/multiplayer vertical scrolling shooter develoved by Razing (known nowadays as Eighting) designed for arcades and published by Able Corporation in Japan and Europe in 1993.
+Sorcer Striker is a single-player/multiplayer vertical scrolling shooter develoved by Razing (known nowadays as Eighting) designed for arcades and published by Able Corporation in Japan and Europe in 1993.
 
 ![image](https://user-images.githubusercontent.com/125266387/222916536-ab94ad0c-399b-41fd-b500-ffbec4198010.png)
 
