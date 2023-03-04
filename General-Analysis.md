@@ -42,7 +42,7 @@ Sorcer Striker belongs to the [scrolling shooter](https://en.wikipedia.org/wiki/
 
 # Technical Profile
 
-CPU: Motorola MC68000 and  Zilog Z80
+CPU: [Motorola MC68000](https://en.wikipedia.org/wiki/Motorola_6800) and  [Zilog Z80](https://en.wikipedia.org/wiki/Zilog_Z80)
 
 ![image](https://user-images.githubusercontent.com/125266387/222922931-0f14404d-1c51-4346-bf13-c22703ba269f.png)
 
@@ -54,15 +54,22 @@ GPU: GP9001 TOAPLAN
 ![image](https://user-images.githubusercontent.com/125266387/222922966-ac6a45f7-4776-46a7-b805-5d0dee576c08.png)
 
 
-Memory: 214 KB (Motorola + Zilog + VRAM)
+Memory: 214 KB (Motorola + Zilog + [VRAM](https://en.wikipedia.org/wiki/Video_random_access_memory))
+
 Sound CPU/MCU: HD647180X0FS6 (Hitachi Z180 Compatible CPU with internal 16k ROM), Z84C0006PEC (Z80), NEC V25
 
 Sound Chips:
+
 YM3812 + YM3014B (DAC)
+
 YM2151 + YM3014B
+
 YM2151 + YM3014B + M6295
+
 YM2151 + YM3012 (DAC) + M6295 + M6295
+
 YMZ280B-F + YAC516-E (DAC)
+
 
 Graphics Custom 208pin QFP: GP9001 L7A0498 TOA PLAN
 
@@ -91,5 +98,5 @@ The game was first ported to the [X6800](https://en.wikipedia.org/wiki/X68000) b
 ## Achievements and reception
 
 [Sorcer Striker](https://en.wikipedia.org/wiki/Sorcer_Striker) was received with positive reviews in Europe and especially in Japan, where it became the seventh most popular game of the moment. Sorcer Striker also served as a cover letter for the [Razing](https://es.wikipedia.org/wiki/8ing/Raizing) company to enter the world of video games since it was its first project. Richard Löwenstein wrote an article for the popular German magazine [Amiga Joker](https://de.wikipedia.org/wiki/Amiga_Joker) where he compared Sorcer Striker with the previous named [Truxton](https://en.wikipedia.org/wiki/Truxton_(video_game)). The port to [X68000](https://en.wikipedia.org/wiki/X68000) was also well received and received a 9/10 star rating from PC magazine [Oh! X](https://ja.wikipedia.org/wiki/Oh!X) in Japan. In 2017 it was valued by [Famitsu](https://en.wikipedia.org/wiki/Famitsu) magazine with a 29/40 for its port to [PlayStation 4](https://en.wikipedia.org/wiki/PlayStation_4).
-tu texto encima de esto y luego borras esta frase, el home ese es para volver a la pagina de inicio tnx
+
  [HOME](Home)
