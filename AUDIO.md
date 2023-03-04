@@ -47,5 +47,14 @@
 
 ## Audio effects
 
+Grabbing a coin sound effect .
+
+Basic enemy explosion .
+
+Big ahip explosion. 
+
+Enemies recieving damage .
+
+Grabbing a power up.
 
  [HOME](Home)
