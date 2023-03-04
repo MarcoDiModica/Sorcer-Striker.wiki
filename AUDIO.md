@@ -64,4 +64,9 @@
 ![](https://media.playright.dk/screen/015/933/25265-sorcer-striker@256x512min.png)
 
 
+
+Link to clips made of a youtube gameplay where it can be apreciated the 100% of the sound effects needed.
+
+[1rst link](https://www.youtube.com/clip/Ugkx4IN71dUDefnE4aocishihCl9AEm5k9qK)
+
  [HOME](Home)
