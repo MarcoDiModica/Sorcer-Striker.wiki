@@ -54,7 +54,7 @@
 ### Big ahip explosion. 
 
 ### Enemies recieving damage .
-
+![](https://media.playright.dk/screen/015/933/25265-sorcer-striker@256x512min.png)
 ### Grabbing a power up.
 
  [HOME](Home)
