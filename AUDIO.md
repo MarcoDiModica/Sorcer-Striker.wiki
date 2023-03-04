@@ -67,11 +67,17 @@
 
 Link to clips made of a youtube gameplay where it can be apreciated the 100% of the sound effects needed.
 
+
+coin sound + power up sound + normal enemie explosion
 [1rst link](https://www.youtube.com/clip/Ugkx4IN71dUDefnE4aocishihCl9AEm5k9qK)
 
+
+big enemie explosion
 [2nd link ](https://youtube.com/clip/Ugkx_pClT2rP-3EWrr_2DBwAf0EXF5wqF-O9)
 
 
+
+enemie recieving dmg + walking sound 
 [3rd link](https://youtube.com/clip/UgkxGNn-9JHaRkTV4cTMM0oWavnO4GlfgVhD)
 
 
