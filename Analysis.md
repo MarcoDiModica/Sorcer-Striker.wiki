@@ -90,6 +90,12 @@ YMZ280B-F + YAC516-E (DAC)
 
 
 # History of the game
+## Team
+The team that developed Sorcer Striker was formed by 4 members: the designer Kazuyuki Nakashima, the programmer [Yuichi Toyama](https://en.wikipedia.org/wiki/Yuichi_Toyama)who already worked in other games such as [Seirei Senshi Spriggan](https://en.wikipedia.org/wiki/Seirei_Senshi_Spriggan),the artist Kenichi Yokoo and the composer [Atsuhiro Motoyama](https://en.wikipedia.org/wiki/Atsuhiro_Motoyama).
+
+![image](https://user-images.githubusercontent.com/125266387/222971085-d7481d73-dd83-469f-b7f8-17fb57edaf78.png)
+
+
 ## Date of release
 Sorcer Striker was released for arcade machines as mentioned before by Able Corporation around Japan and Europe in May 1993. During 1994 the Japanese company [Shinseisha](https://en.wikipedia.org/wiki/Shinseisha) released an official adaptation of Sorcer Striker as a manga by Raizing and the same year they published an album with the game soundtrack exclusively in Japan.
 
