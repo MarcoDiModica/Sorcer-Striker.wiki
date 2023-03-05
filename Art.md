@@ -112,6 +112,12 @@ The art of the game is science fantasy, done all with pixel art.
 
 ## Background
 
+**FOREST BACKGROUND**
 
+**CASTLE BACKGROUND**
+
+**WATER BACKGROUND**
+
+**GARDEN BACKGROUND**
 
 [HOME](Home)
