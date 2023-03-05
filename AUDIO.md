@@ -55,14 +55,14 @@
 
 ### Basic enemy explosion .
 
-[basic enemie](https://drive.google.com/drive/u/0/folders/1dP5HvGg7eGf3m6TUaVpeSurnqQ2j4Pb7)
+[basic enemie](https://drive.google.com/file/d/1dJGhzbke6T3PBoCdNSFNdSdr4uA1_3LI/view?usp=share_link)
 
 
 ![](https://i.987967.xyz/previews/sstrikera.png)
 
 ### Big ship explosion. 
 
-[big enemie ](https://drive.google.com/drive/u/0/folders/1dP5HvGg7eGf3m6TUaVpeSurnqQ2j4Pb7)
+[big enemie ](https://drive.google.com/file/d/1GAP6eitx9l5BueWWBpIgTlY_IisTj6fT/view?usp=share_link)
 
 ![](https://media.playright.dk/screen/015/933/25271-sorcer-striker@256x512min.png)
 
