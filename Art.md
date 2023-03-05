@@ -60,10 +60,58 @@ The art of the game is science fantasy, done all with pixel art.
 
 ![p1](https://user-images.githubusercontent.com/125266260/222969775-6738fcee-19ba-4c9e-8da9-ccfc50330272.PNG)
 
+---
+
 ## ENEMIES
 
+**MECHA PLANE**
+
+![1](https://user-images.githubusercontent.com/125266260/222979572-effff838-5a4d-46e1-be69-53a6b85492cd.PNG)
+
+**TANK**
+
+![2](https://user-images.githubusercontent.com/125266260/222979587-f51d90e2-5d66-42fe-a543-986e82495405.PNG)
+
+**FLYING BALOON**
+
+![3](https://user-images.githubusercontent.com/125266260/222979605-8f587f1a-e001-421f-9552-f48710590f11.PNG)
+
+**SUPER FROG**
+
+![4](https://user-images.githubusercontent.com/125266260/222979619-d55ccbf6-3f8b-41a9-9bed-4883f38929a3.PNG)
+
+**FLYING CHEST**
+
+![5](https://user-images.githubusercontent.com/125266260/222979633-7df32f1a-4dd3-445f-9861-27e1d7cc4cb0.PNG)
+
+**MECHA DRAGON**
+
+![6](https://user-images.githubusercontent.com/125266260/222979660-ee80b95e-0f1e-43fe-8266-cfee6cabae36.PNG)
+
+**MECHA SORCERER**
+
+![7](https://user-images.githubusercontent.com/125266260/222979669-ea00e4bc-123d-4106-ba4b-6241c3968bf7.PNG)
+
+**MECHA**
+
+![8](https://user-images.githubusercontent.com/125266260/222979680-343c3c65-e7ff-485a-909f-6e3c922bbc55.PNG)
+
+**MECHA TURTLE**
+
+![9](https://user-images.githubusercontent.com/125266260/222979692-432cc0d7-5b4f-4ea6-9e07-a88a03efae41.PNG)
+
+**BIG RED PLANE**
+
+![10](https://user-images.githubusercontent.com/125266260/222979721-3f511688-590c-4e2c-9ef9-9b397a670db9.PNG)
+
+**STAGE 1 BOSS (TRIPLE MECHA FLYING TURTLE)**
+
+![12](https://user-images.githubusercontent.com/125266260/222979755-11e0bb4e-bf91-4918-8cf1-6d11c4492e1d.PNG)
+
+---
+
+## Background
 
 
 
-tu texto encima de esto y luego borras esta frase, el home ese es para volver a la pagina de inicio tnx
- [HOME](Home)
+[HOME](Home)
