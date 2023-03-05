@@ -1,47 +1,47 @@
 #  Sound track
-### 01 destiny and ambition      [music](https://drive.google.com/file/d/1INVyAYCPmJmSVxMR4uZpXisNxvUk2UUp/view?usp=share_link)
+### 01 Destiny and Ambition      [music](https://drive.google.com/file/d/1INVyAYCPmJmSVxMR4uZpXisNxvUk2UUp/view?usp=share_link)
 
 ![Sorcer Striker](https://www.myabandonware.com/media/screenshots/s/sorcer-striker-qqr/sorcer-striker_2.png)
 
 
 
-### 02 credit    [music](https://drive.google.com/file/d/17rTLJDiTPpmEyXGLcpE8K3x1dN1Mr-BV/view?usp=share_link)
+### 02 Credit    [music](https://drive.google.com/file/d/17rTLJDiTPpmEyXGLcpE8K3x1dN1Mr-BV/view?usp=share_link)
 
  ![Sorcer Striker](https://vgmrips.net/files/Arcade/Sorcer_Striker_%28Toaplan_2%29.png)
 
 
-### 03 inspire    [music](https://drive.google.com/file/d/1ZN90ehwKCq0b6TQLPwce9SZYPAks5R6s/view?usp=share_link)
+### 03 Inspire    [music](https://drive.google.com/file/d/1ZN90ehwKCq0b6TQLPwce9SZYPAks5R6s/view?usp=share_link)
 
  ![Sorcer Striker](https://i.ytimg.com/vi/r-BdDAty_0k/sddefault.jpg)
 
 
-### 04 sorcer striker   [music](https://drive.google.com/file/d/1HLsuNKpP24XTC6q64WOoDOlESHVR8szQ/view?usp=share_link)
+### 04 Sorcer Striker   [music](https://drive.google.com/file/d/1HLsuNKpP24XTC6q64WOoDOlESHVR8szQ/view?usp=share_link)
 
 ![Sorcer Striker](https://www.emurom.net/images/emulation/mame/bosses/sstriker.webp)
 
 
 
 
-### 05 exclaiming targets 1st boss     [music](https://drive.google.com/file/d/1zNKMTeYQtzh4I0tK9saZbOSYz9p4ZHf2/view?usp=share_link)
+### 05 Exclaiming targets first boss     [music](https://drive.google.com/file/d/1zNKMTeYQtzh4I0tK9saZbOSYz9p4ZHf2/view?usp=share_link)
 
 ![Sorcer Striker](https://cdn.gamekult.com/images/gallery/32/325489/sorcer-striker-ps4-69f9dfda.jpg)
 
 
  
 
-### 06 round clear   [music](https://drive.google.com/file/d/1GEMrWb9YKpjgqEBsBlBBcf8NVA2yiZoz/view?usp=share_link)
+### 06 Round clear   [music](https://drive.google.com/file/d/1GEMrWb9YKpjgqEBsBlBBcf8NVA2yiZoz/view?usp=share_link)
 
 ![Sorcer Striker](https://media.playright.dk/screen/015/933/25269-sorcer-striker@800x600min.png)
 
 
 
-### 07 riot dance [music](https://drive.google.com/file/d/1dVBe7LF36NwFamm6Xxw1I0vOaAj5olIj/view?usp=share_link)
+### 07 Riot dance [music](https://drive.google.com/file/d/1dVBe7LF36NwFamm6Xxw1I0vOaAj5olIj/view?usp=share_link)
 
 ![Sorcer Striker](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0vlrPxN3kKBixgqV1vRkuTOkBDT0yIKq_mw&usqp=CAU)
 
 
 
-### 08 spiral locus  [music](https://drive.google.com/file/d/1fCf6YPVSRvrSHrfwgsMFzjCNZT7Sp3Tr/view?usp=share_link)
+### 08 Spiral locus  [music](https://drive.google.com/file/d/1fCf6YPVSRvrSHrfwgsMFzjCNZT7Sp3Tr/view?usp=share_link)
 
 ![Sorcer Striker](https://i.ytimg.com/vi/lHNFkVJ0t6E/maxresdefault.jpg)
 
