@@ -1,5 +1,5 @@
 # Genre
-[Sorcer Striker](https://en.wikipedia.org/wiki/Sorcer_Striker) is a single-player/multiplayer [vertical scrolling shooter](https://en.wikipedia.org/wiki/Vertically_scrolling_video_game#Vertically_scrolling_shooters) develoved by [Razing](https://es.wikipedia.org/wiki/8ing/Raizing) (known nowadays as Eighting) designed for arcades(specifically the Sega System 18) and published by Able Corporation in Japan and Europe in 1993.
+[Sorcer Striker](https://en.wikipedia.org/wiki/Sorcer_Striker) is a single-player/multiplayer [vertical scrolling shooter](https://en.wikipedia.org/wiki/Vertically_scrolling_video_game#Vertically_scrolling_shooters) develoved by [Raizing](https://es.wikipedia.org/wiki/8ing/Raizing) (known nowadays as Eighting) designed for arcades(specifically the Sega System 18) and published by Able Corporation in Japan and Europe in 1993.
 
 ![image](https://user-images.githubusercontent.com/125266387/222916536-ab94ad0c-399b-41fd-b500-ffbec4198010.png) 
 
