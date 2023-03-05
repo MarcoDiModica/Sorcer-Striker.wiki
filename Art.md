@@ -114,10 +114,39 @@ The art of the game is science fantasy, done all with pixel art.
 
 **FOREST BACKGROUND**
 
+![Background-forest](https://user-images.githubusercontent.com/125266260/222983735-3adc3b56-6ddb-4451-873d-18887656c0f2.png)
+
+**STARTING BACKGROUND**
+
+![Background-stage1-1](https://user-images.githubusercontent.com/125266260/222983792-1bf20f89-82fe-4d09-b640-b53cf23cbf66.png)
+
+![Background-stage1-2](https://user-images.githubusercontent.com/125266260/222983794-afb075cb-3977-4ad7-9e39-c73d7a99a6f0.png)
+
+![Background-stage1-3](https://user-images.githubusercontent.com/125266260/222983796-98dc093a-eb3b-4319-80a0-6ad205eb0890.png)
+
 **CASTLE BACKGROUND**
+
+![Background-floatingcastle-1](https://user-images.githubusercontent.com/125266260/222983744-b56eab00-c71b-425b-beea-17a4e8ff6676.png)
 
 **WATER BACKGROUND**
 
+![Background-water](https://user-images.githubusercontent.com/125266260/222983749-258a99f0-d2fb-489f-8cc4-2189a2b3b4ac.png)
+
 **GARDEN BACKGROUND**
 
+![Background-floatingcastle-2 (1)](https://user-images.githubusercontent.com/125266260/222983759-7bf17be4-54e7-4a65-a86c-137a767f977f.png)
+
+![Background-floatingcastle-3](https://user-images.githubusercontent.com/125266260/222983760-64b0ff92-740e-4e52-b09a-ac5939234091.png)
+
+![Background-floatingcastle-4](https://user-images.githubusercontent.com/125266260/222983761-9b44b74b-50d4-4ed5-b7f0-9fb0243ba595.png)
+
+![Background-floatingcastle-5](https://user-images.githubusercontent.com/125266260/222983762-ba178591-b4f5-4652-93ec-449e40e07aee.png)
+
+**MENU BACKGROUND**
+
+![Background-inicio](https://user-images.githubusercontent.com/125266260/222983777-71405572-6bc7-4778-b03a-35a99f051d2c.png)
+
+![Background-menu](https://user-images.githubusercontent.com/125266260/222983778-4775c7e7-c4fb-4e9a-8fcd-deb70a58ce8c.png)
+
+---
 [HOME](Home)
