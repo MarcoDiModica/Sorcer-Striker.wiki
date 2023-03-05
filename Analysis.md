@@ -90,8 +90,10 @@ YMZ280B-F + YAC516-E (DAC)
 
 
 # History of the game
-## Team
-The team that developed Sorcer Striker was formed by 4 members: the designer Kazuyuki Nakashima, the programmer [Yuichi Toyama](https://en.wikipedia.org/wiki/Yuichi_Toyama)who already worked in other games such as [Seirei Senshi Spriggan](https://en.wikipedia.org/wiki/Seirei_Senshi_Spriggan),the artist Kenichi Yokoo and the composer [Atsuhiro Motoyama](https://en.wikipedia.org/wiki/Atsuhiro_Motoyama).
+## Early development
+The team that developed Sorcer Striker was formed by 4 members: the designer Kazuyuki Nakashima, the programmer [Yuichi Toyama](https://en.wikipedia.org/wiki/Yuichi_Toyama) who already worked in other games such as [Seirei Senshi Spriggan](https://en.wikipedia.org/wiki/Seirei_Senshi_Spriggan), the artist Kenichi Yokoo and the composer [Atsuhiro Motoyama](https://en.wikipedia.org/wiki/Atsuhiro_Motoyama).
+
+The development started in 1992, with the team working in their own apartament. Thanks to Yuichi Toyama the team had development tools and help/support from Toaplan. The first concept of the game was a Chinese kung-fu shoot em' up called Haougekiden Saifuaa, but was rapidly discarded as the Toaplan team and [Tatsuya Uemura](https://en.wikipedia.org/wiki/Tatsuya_Uemura) thought that the shooter needed to have a worldwide appeal, they transformed the game into a more fantasy-themed game in order to attract more people.
 
 ![image](https://user-images.githubusercontent.com/125266387/222971085-d7481d73-dd83-469f-b7f8-17fb57edaf78.png)
 
