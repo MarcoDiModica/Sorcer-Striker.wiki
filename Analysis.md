@@ -22,19 +22,23 @@ Sorcer Striker belongs to the [scrolling shooter](https://en.wikipedia.org/wiki/
 
 ![image](https://user-images.githubusercontent.com/125266387/222916709-3e79e7e1-81ce-4f59-88c3-f667b386a73e.png)
 
+_Gameplay of Taito_
 
 
 ![image](https://user-images.githubusercontent.com/125266387/222916869-4192ed5c-e75d-4cb6-ab3b-7a3a2dabaa80.png)
 
+_Taito game cover_
 
 * [**Raiden II**](https://es.wikipedia.org/wiki/Raiden_II) is also a vertically scrolling shooter developed by [Seibu Kaihatsu](https://en.wikipedia.org/wiki/Seibu_Kaihatsu) for arcade machines in 1993. This game is a sequel of [Raiden](https://en.wikipedia.org/wiki/Raiden_(video_game)) that continues the story of the defense of the Earth from the machines of the Crystals. In this game the player can switch between two types of weapon (heavy or normal) which can be upgraded with power-ups. The game also features [multiplayer mode](https://en.wikipedia.org/wiki/Multiplayer_video_game).
 
 ![image](https://user-images.githubusercontent.com/125266387/222916842-5659171e-7be3-48a3-b2a0-b708a0a45aec.png)
 
+_Gameplay of Raiden II_
 
 
 ![image](https://user-images.githubusercontent.com/125266387/222916854-e88ffef2-3215-46f6-b402-ccc5b4462c08.png)
 
+_Raiden II cover_
 
 
 
@@ -95,12 +99,19 @@ The development started in 1992, with the team working in their own apartament. 
 
 ![image](https://user-images.githubusercontent.com/125266387/222971085-d7481d73-dd83-469f-b7f8-17fb57edaf78.png)
 
+_first sketches of the game_
 
 ## Date of release
 Sorcer Striker was released for arcade machines as mentioned before by Able Corporation around Japan and Europe in May 1993. During 1994 the Japanese company [Shinseisha](https://en.wikipedia.org/wiki/Shinseisha) released an official adaptation of Sorcer Striker as a manga by Raizing and the same year they published an album with the game soundtrack exclusively in Japan.
 
 ![image](https://user-images.githubusercontent.com/125266387/222921161-b9a97450-f081-4803-83d6-ff450df5a337.png)
+
+_Sorcer Striker manga art_
+
 ![image](https://user-images.githubusercontent.com/125266387/222920926-3d90b1ab-e99c-4dda-90e8-1a5391e541ed.png)
+
+_Eighting logo_
+
 
 ## Ports
 The game was first ported to the [X6800](https://en.wikipedia.org/wiki/X68000) by Electronic Arts on December 16 in 1994 which featured a [MIDI](https://en.wikipedia.org/wiki/MIDI) adapter. A few months later the game was ported this time to [FM Towns](https://en.wikipedia.org/wiki/FM_Towns) and published once again by Electronic Arts in February 1995, with the difference that this port had a lower frame rate and did not include as many special effects as in the X6800 port but improved the game's audio quality. Ten years later the game was once again ported to mobile phone platforms such as [EZweb](https://en.wikipedia.org/wiki/Au_(mobile_phone_company)) by the company Eighting, which is Raizing with an updated name. The last port that Sorcer Striker had was in November 2017 for the [PlayStation 4](https://en.wikipedia.org/wiki/PlayStation_4). This last port had improvements such as an easier difficulty and the option to play with two ships simultaneously with in single player mode.
