@@ -49,7 +49,7 @@
 
 ### Grabbing a coin sound effect .
 
-[Coin sound](https://drive.google.com/drive/u/0/folders/1dP5HvGg7eGf3m6TUaVpeSurnqQ2j4Pb7)
+[Coin sound](https://drive.google.com/file/d/1DeuxUgBmf7u6E88lp9ebWDmiLVbJ0Jow/view?usp=share_link)
 
 ![](https://t1.daumcdn.net/cfile/tistory/115DAD1A4C821F3F9F)
 
