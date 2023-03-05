@@ -40,6 +40,28 @@ The art of the game is science fantasy, done all with pixel art.
 
 # SPRITES
 
+## Characters
+
+**CHITTA**
+
+![p2](https://user-images.githubusercontent.com/125266260/222969711-4f46aa1f-6d4b-47f7-8ed4-84977d862792.PNG)
+
+**MIYAMOTO**
+
+![p3](https://user-images.githubusercontent.com/125266260/222969748-f66536d3-ce91-47d2-bb9a-22f73e2b62b2.PNG)
+
+**NIRVANA**
+
+![p4](https://user-images.githubusercontent.com/125266260/222969760-dc1b5ccf-3eff-4c6c-9f51-2b53b0fc4f07.PNG)
+
+**GAIN**
+
+![p1](https://user-images.githubusercontent.com/125266260/222969775-6738fcee-19ba-4c9e-8da9-ccfc50330272.PNG)
+
+**MIYAMOTO SPRITE**
+
+![Sharp X68000 - Mahou Daisakusen - Miyamoto (1)](https://user-images.githubusercontent.com/125266260/222969798-8ce0e656-de11-4d86-8f2e-7d24783e14e2.png)
+
 
 tu texto encima de esto y luego borras esta frase, el home ese es para volver a la pagina de inicio tnx
  [HOME](Home)
