@@ -35,9 +35,7 @@ Sorcer Striker belongs to the [scrolling shooter](https://en.wikipedia.org/wiki/
 
 ![image](https://user-images.githubusercontent.com/125266387/222916854-e88ffef2-3215-46f6-b402-ccc5b4462c08.png)
 
-## Achievements and reception
 
-[Sorcer Striker](https://en.wikipedia.org/wiki/Sorcer_Striker) was received with positive reviews in Europe and especially in Japan, where it became the seventh most popular game of the moment. Sorcer Striker also served as a cover letter for the [Razing](https://es.wikipedia.org/wiki/8ing/Raizing) company to enter the world of video games since it was its first project. Richard Löwenstein wrote an article for the popular German magazine [Amiga Joker](https://de.wikipedia.org/wiki/Amiga_Joker) where he compared Sorcer Striker with the previous named [Truxton](https://en.wikipedia.org/wiki/Truxton_(video_game)). The game was ported to the [X68000](https://en.wikipedia.org/wiki/X68000) and published by [Electronic Arts](https://en.wikipedia.org/wiki/Electronic_Arts) on December 16, 1994, which was also well received and received a 9/10 star rating from PC magazine [Oh! X](https://ja.wikipedia.org/wiki/Oh!X) in Japan. In 2017 it was valued by [Famitsu](https://en.wikipedia.org/wiki/Famitsu) magazine with a 29/40 for its port to [PlayStation 4](https://en.wikipedia.org/wiki/PlayStation_4).
 
 
 # Technical Profile
