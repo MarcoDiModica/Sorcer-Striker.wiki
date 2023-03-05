@@ -119,17 +119,50 @@ The protagonist's Sorcer Striker will explode upon contact with any projectile o
 When the three starting lifes are lost by the player, the whole screen will be tinted grey, the game will momentarily pause, and a message asking if the player wishes to continue will appear, as well as a countdown. If the countdown reaches to its end, the run will finish and the player will be brought to the main menu; this would serve as a defeat. If the player decides to continue, however, a credit will be expended and they will be given the possibility to chose character once again, anyhow in a more simplistic way than the portrayed in the character selection screen (in the top left corner of the screen four small sprites appear to be chosen). When the player has chosen a character, life counters, number of bombs, score and upgrades will be reset, and the invencibility period will start. 
 
 ### - Level begins
-This event is a short, momentarily animation-like action, that occurs in the launching point of every stage, in which the player's ship is positioned at the central vertical axis of the screen and a stylized message of the title of the stage is presented to the player before givin them control of the ship.
+This event is a short, momentarily animation-like action, that occurs in the launching point of every stage, in which the player's ship is positioned at the central vertical axis of the screen and a stylized message of the title of the stage is presented to the player before givin them control of the ship. We must mention again that upgrades are mantained between stages.
 
 
 ## Objects to be defined
-This subsection will consist on a brief list containing the basic features of every set of objects (player, enemies...) presented by _Sorcer Striker_.
+This subsection will consist on a brief list containing the basic features of every set of objects (player, enemies...) present in _Sorcer Striker_.
 
+### - Player
+Selected character, selected ship, movement, enhancements, equipped power-ups, quantity of stacked power-ups, number of lifes, number of bombs, hitbox. 
 
+### - Enemy
+Type of enemy, class of enemy (normal, mini-boss, boss), point of spawn, movement patterns, attack patterns, life, type of projectile, hitbox, score given.
+
+### - Projectile
+Type of projectile (allied or enemy), class of projectile (normal, ice, fire, wind, bomb), hitbox, damage, trajectory, point of generation, point of despawn.
+
+### - Power-ups
+Type of power-up (tomes), type of attack produced regarding chosen character, trajectory, point of generation, point of despawn, hitbox, movement pattern of the generator entites, score given,
+
+### - Consumables
+Type of consumable (flying bag of coins, flying bomb recharge), movement pattern, hitbox, trajectory, score given.
+
+### - Environment elements
+Point of spawn, hitbox, score given.
 
 ***
 
 # 4. **Controls** 
+Controls obtained from an emulator.
+
+ | Control | Keyboard | Gamepad |
+ | -------- | -------- | -------- |
+ | Insert coin* | Shift | SELECT |
+ | Skip intro*/Start game* | Enter | START |
+ | Select character* | Left arrow/Right arrow | DPAD_LEFT/DPAD_RIGHT |
+ | Select character* | X & S | BUTTON_2 |
+ | Move forward | Up arrow | DPAD_UP |
+ | Move left | Left arrow | DPAD_LEFT |
+ | Move right | Right arrow | DPAD_RIGHT |
+ | Move backwards | Down arrow | DPAD_DOWN |
+ | Bomb | X | BUTTON_2 |
+ | Shoot | S | BUTTON_4 |
+ | Accept | X | BUTTON_2 | 
+
+ **Controls with (*) are only applied to menus**
 
 tu texto encima de esto y luego borras esta frase, el home ese es para volver a la pagina de inicio tnx
  [HOME](Home)
