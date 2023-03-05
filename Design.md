@@ -164,5 +164,5 @@ Controls obtained from an emulator.
 
  **Controls with (*) are only applied to menus**
 
-tu texto encima de esto y luego borras esta frase, el home ese es para volver a la pagina de inicio tnx
+
  [HOME](Home)
