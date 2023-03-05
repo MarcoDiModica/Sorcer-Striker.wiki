@@ -70,10 +70,13 @@
 
 ### Enemies recieving damage .
 
-
+[recieving dmg](https://drive.google.com/file/d/19FsE_8lWWRkn689xCz1diD_4NdHkwSvm/view?usp=share_link)
 
 ![](https://media.playright.dk/screen/015/933/25265-sorcer-striker@256x512min.png)
 ### Grabbing a power up.
+
+[power up](https://drive.google.com/file/d/1ZcVnjY4HTy-chGBPE0zIYqVNHkKGg7WQ/view?usp=share_link)
+
 ![](https://media.playright.dk/screen/015/933/25271-sorcer-striker@256x512min.png)
 
 ### Walking sound 
