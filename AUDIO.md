@@ -48,8 +48,16 @@
 ## Audio effects
 
 ### Grabbing a coin sound effect .
+
+[Coin sound](https://drive.google.com/drive/u/0/folders/1dP5HvGg7eGf3m6TUaVpeSurnqQ2j4Pb7)
+
 ![](https://t1.daumcdn.net/cfile/tistory/115DAD1A4C821F3F9F)
+
 ### Basic enemy explosion .
+
+[basic enemie](https://drive.google.com/drive/u/0/folders/1dP5HvGg7eGf3m6TUaVpeSurnqQ2j4Pb7)
+
+
 ![](https://i.987967.xyz/previews/sstrikera.png)
 
 ### Big ship explosion. 
@@ -66,6 +74,11 @@
 
 
 Link to clips made of a youtube gameplay where it can be apreciated the 100% of the sound effects needed.
+
+[Coin sound](https://drive.google.com/drive/u/0/folders/1dP5HvGg7eGf3m6TUaVpeSurnqQ2j4Pb7)
+
+
+
 
 
 coin sound + power up sound + normal enemie explosion
